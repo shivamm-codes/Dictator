@@ -1,0 +1,15 @@
+<Application x:Class="Voxline.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <Color x:Key="Ink">#101827</Color>
+    <Color x:Key="Panel">#172235</Color>
+    <Color x:Key="Muted">#93A4BC</Color>
+    <Color x:Key="Mint">#65F0C2</Color>
+    <SolidColorBrush x:Key="InkBrush" Color="{StaticResource Ink}" />
+    <SolidColorBrush x:Key="PanelBrush" Color="{StaticResource Panel}" />
+    <SolidColorBrush x:Key="MutedBrush" Color="{StaticResource Muted}" />
+    <SolidColorBrush x:Key="MintBrush" Color="{StaticResource Mint}" />
+  </Application.Resources>
+</Application>
